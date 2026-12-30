@@ -1,6 +1,6 @@
 # Finding a planet by the dimming of its star
 
-*An amateur study · December 29, 2026 · [Code and data](README.md)*
+*By Renato Moura Cavalcanti da Silva · An amateur study · December 29, 2026 · [Code and data](README.md)*
 
 > **Please read this first.** This is a learning project, not peer-reviewed research. The planet is not new: it was announced in 2008. The study was developed with an AI assistant (Claude, by Anthropic), which wrote the code, ran the calculations and drafted the text at my request.
 

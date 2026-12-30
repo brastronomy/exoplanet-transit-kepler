@@ -6,11 +6,11 @@ A learning project in astronomy. It takes ten days of real measurements by NASA'
 
 **The answer: it is a planet, 1.5 times as wide as Jupiter, with a year of 2.2 days.** The program finds it without being told where to look, and every measurement agrees with the published ones. The planet, HAT-P-7 b, has been known since 2008.
 
-**[Read the full study](STUDY.md)** ([PDF](study.pdf)). It starts with a section without equations.
+**[Read the full study](STUDY.md)** ([PDF](study.pdf), [PDF in Portuguese](Achar%20um%20planeta%20pela%20queda%20de%20brilho%20da%20estrela.pdf)). It starts with a section without equations.
 
 ## Before you rely on this
 
-- **This is an amateur study**, not peer-reviewed research.
+- **This is an amateur study** by Renato Moura Cavalcanti da Silva, not peer-reviewed research.
 - **The planet is not new.** It was announced by [Pál et al. (2008)](https://arxiv.org/abs/0803.0746).
 - **It was developed with an AI assistant** (Claude, by Anthropic), which wrote the code, ran the calculations and drafted the text at my request. I use it to learn.
 - **Corrections are welcome.** If you find a mistake, please open an issue.
